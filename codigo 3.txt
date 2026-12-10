@@ -1,0 +1,21 @@
+var M = [
+  [15, 40, 75],
+  [55, 85, 30],
+  [90, 10, 45]
+];
+
+var somaLinha1 = 0;
+var somaLinha2 = 0;
+var somaLinha3 = 0;
+
+para (var i = 0; i < 3; i = i + 1) {
+  somaLinha1 = somaLinha1 + M[0][i];
+  somaLinha2 = somaLinha2 + M[1][i];
+  somaLinha3 = somaLinha3 + M[2][i];
+}
+
+escreva("Soma da primeira linha: " + somaLinha1);
+escreva("");
+escreva("Soma da segunda linha: " + somaLinha2);
+escreva("");
+escreva("Soma da terceira linha: " + somaLinha3);
