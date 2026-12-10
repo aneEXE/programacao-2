@@ -1,0 +1,24 @@
+var M = [15, 40, 75][55, 85, 30][90, 10, 45];
+
+var vetor = [];
+var tamanho = 20;
+
+para (var i = 0; i < tamanho; i = i + 1) {
+  }
+  
+escreva("Vetro Gerado: ");
+escreva(vetor);
+
+var menorElemento = vetor[0];
+var posicaoMenor = 0;
+
+para (var i = 1; i < tamanho; i = i + 1) {
+  se (vetor[i] < menorElemento) {
+    menorElemento = vetor[i];
+      posicaoMenor = i;
+      }
+  }
+  
+  escreva("");
+  escreva("Menor Elemento: " + menorElemento);
+  escreva("Posicao do menor elemento (indice): " + posicaoMenor);
