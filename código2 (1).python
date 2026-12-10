@@ -1,0 +1,35 @@
+exercicio 2
+
+numeros = []
+
+
+numeros.append(10)
+numeros.append(20)
+numeros.append(30)
+numeros.append(40)
+
+
+numeros.insert(2, 25)
+
+print("Lista inicial:", numeros)
+
+
+valor = int(input("Digite um número para buscar: "))
+
+if valor in numeros:
+    print("O número está no índice:", numeros.index(valor))
+else:
+    print("Esse número não existe na lista.")
+
+valor_excluir = int(input("Digite um número que deseja excluir: "))
+
+if valor_excluir in numeros:
+    posicao = numeros.index(valor_excluir)
+    print("A posição do número é:", posicao)
+
+    valor_excluido = numeros.pop(posicao)
+
+    print("Valor excluído:", valor_excluido)
+    print("Lista final:", numeros)
+else:
+    print("Esse número não existe na lista.")
