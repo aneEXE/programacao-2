@@ -1,0 +1,9 @@
+código 1
+
+var N = [];
+para (var i = 0; i < 20; i = i + 1) { N[i] = aleatorio_entre(1, 100); }
+var menor = N[0]; var pos = 0;
+para (var i = 1; i < tamanho(N); i = i + 1) {
+    se (N[i] < menor) { menor = N[i]; pos = i; }
+}
+escreva("Menor: " + texto(menor) + " na posição " + texto(pos));
