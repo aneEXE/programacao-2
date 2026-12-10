@@ -1,0 +1,5 @@
+aluno = {"nome": "Maria", "Idade": 17, "Turma": "3A"}
+
+with open("aluno.txt", "a", encoding="utf-8") as arquivo:
+    for chave, valor in aluno.items():
+        arquivo.write(f"{chave}: {valor}\n")
