@@ -1,0 +1,17 @@
+código 4
+
+var vetor = [8];
+
+escreva("Vetor original:");
+escreva(vetor);
+
+para (var i = 0; i < 4; i = i + 1) {
+    var j = 7 - i; 
+    
+    var aux = vetor[i];
+    vetor[i] = vetor[j];
+    vetor[j] = aux;
+}
+
+escreva("Vetor invertido:");
+escreva(vetor);
