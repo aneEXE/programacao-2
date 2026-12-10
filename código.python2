@@ -1,0 +1,23 @@
+código 2
+
+
+
+m = [[0] * 11 for i in range(11)]
+
+m[0][0] = "X"
+
+for j in range(1, 11):
+    m[0][j] = j
+
+for i in range(1, 11):
+    m[i][0] = i
+
+
+for i in range(1, 11):
+    for j in range(1, 11):
+        m[i][j] = m[i][0] * m[0][j]
+
+for linha in m:
+    for v in linha:
+        print(str(v).ljust(4), end="")
+    print()
