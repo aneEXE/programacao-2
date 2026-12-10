@@ -1,0 +1,8 @@
+código 5
+
+var A = 3
+var S = [2, 4, 6, 8, 10, 12]
+
+para (var i = 0; i < 6; i = i + 1) {
+    var produto = S[i] * A
+    escreva(produto)
