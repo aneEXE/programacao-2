@@ -1,0 +1,23 @@
+código 3
+
+var vetor = [10];
+
+escreva("Vetor original:");
+para (var i = 0; i < 10; i = i + 1) {
+    escreva(vetor[i]);
+}
+
+para (var i = 0; i < 10; i = i + 1) {
+    para (var j = 0; j < 9; j = j + 1) {
+        se (vetor[j] > vetor[j + 1]) {
+            var aux = vetor[j];
+            vetor[j] = vetor[j + 1];
+            vetor[j + 1] = aux;
+        }
+    }
+}
+
+escreva("Vetor ordenado de forma crescente:");
+para (var i = 0; i < 10; i = i + 1) {
+    escreva(vetor[i]);
+}
