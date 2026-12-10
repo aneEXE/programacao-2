@@ -1,0 +1,14 @@
+var n = 10;
+var tab = [];
+var i;
+var j;
+
+para (i=0; i=n; i = i + 1){
+    tab[i] = [];
+    escreva("=======");
+    escreva("Tabuada do: " +texto(i));
+    para (j=0; j<=n; j= j + 1){
+        tab[i] [j] = (i) + (j);
+        escreva(texto(i) + "=" + texto(j) + "=" + texto(tab[i][j]));
+    }
+}
