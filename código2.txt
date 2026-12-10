@@ -1,0 +1,11 @@
+código 2
+
+var numeros = [20];
+var pares = 0;
+para (var i = 0; i < tamanho(numeros); i = i + 1) {
+    se (numeros[i] % 2 == 0) {
+        pares = pares + 1;
+    }
+}
+
+escreva("Quantidade de números pares: " + pares);
